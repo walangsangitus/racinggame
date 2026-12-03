@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Circuit — Racing Game</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="game-canvas"></canvas>
+    <canvas id="hud-canvas"></canvas>
+
+    <div id="menu-overlay" class="overlay">
+      <div class="menu-card">
+        <div class="brand-row">
+          <span class="brand-tag">CHAMPIONSHIP EDITION</span>
+          <h1 class="brand-title">APEX CIRCUIT</h1>
+          <p class="brand-sub">Brake early. Nail the apex. Hold the line.</p>
+        </div>
+
+        <div class="selector-grid">
+          <section class="selector-panel">
+            <h2 class="panel-label">SELECT TRACK</h2>
+            <div id="track-list" class="option-list"></div>
+          </section>
+
+          <section class="selector-panel">
+            <h2 class="panel-label">SELECT CAR</h2>
+            <div id="car-list" class="option-list"></div>
+          </section>
+        </div>
+
+        <div class="menu-footer">
+          <div class="controls-strip">
+            <span><kbd>W</kbd>/<kbd>↑</kbd> Throttle</span>
+            <span><kbd>S</kbd>/<kbd>↓</kbd> Brake</span>
+            <span><kbd>A</kbd><kbd>D</kbd>/<kbd>←</kbd><kbd>→</kbd> Steer</span>
+            <span><kbd>Space</kbd> Drift</span>
+            <span><kbd>Shift</kbd> Boost</span>
+            <span><kbd>C</kbd> Camera</span>
+            <span><kbd>R</kbd> Reset</span>
+          </div>
+          <div class="action-row">
+            <button id="sound-toggle" class="btn-secondary" type="button">Audio: ON</button>
+            <button id="start-race-btn" class="btn-primary" type="button">START RACE</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="finish-overlay" class="overlay hidden">
+      <div class="finish-card">
+        <span class="brand-tag" id="finish-badge">RACE COMPLETE</span>
+        <h2 class="finish-title" id="finish-headline">P1 — VICTORY</h2>
+        <div class="finish-stats" id="finish-stats"></div>
+        <div class="standings-table" id="finish-standings"></div>
+        <div class="action-row">
+          <button id="menu-btn" class="btn-secondary" type="button">GARAGE</button>
+          <button id="retry-btn" class="btn-primary" type="button">RACE AGAIN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
